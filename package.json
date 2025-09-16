@@ -1,0 +1,17 @@
+{
+  "name": "zhongkui-art",
+  "version": "1.0.0",
+  "description": "钟馗主题现代网页，基于Vue.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^5.0.0"
+  }
+}
